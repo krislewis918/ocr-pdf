@@ -1,0 +1,43 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build and release artifacts
+build/
+dist/
+release/
+*.part
+
+# Downloaded OCR/PDF engines (restored by scripts/fetch_windows_tools.ps1)
+tools/
+.tool-cache/
+
+# Local validation and user data
+tmp/
+logs/
+jobs/
+settings.json
+.ocr-pdf-data
+.install-test/
+.prototype/
+.validation/
+
+# Local agent/IDE/build caches
+.agents/
+.build-tcl/
+.pyinstaller-cache/
+.sandbox-temp/
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini

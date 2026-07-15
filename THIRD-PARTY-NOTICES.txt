@@ -1,0 +1,29 @@
+OCR PDF includes the following third-party components.
+
+Tesseract OCR 5.5.0
+Copyright 2006-2026 Tesseract contributors.
+Licensed under the Apache License 2.0.
+https://github.com/tesseract-ocr/tesseract
+
+Tesseract English, Vietnamese and orientation trained data
+Copyright Tesseract contributors.
+English and Vietnamese models are distributed from the official
+tessdata_best project. Orientation data is supplied with Tesseract.
+https://github.com/tesseract-ocr/tessdata_best
+
+Leptonica and libraries shipped with the UB Mannheim Tesseract Windows build
+are distributed under their respective open-source licenses. The original
+license/readme files are retained inside tools/tesseract where provided.
+https://github.com/UB-Mannheim/tesseract/wiki
+
+Poppler for Windows 26.02.0-0
+Poppler and bundled libraries are distributed under their respective
+open-source licenses. The license files supplied by the Windows distribution
+are retained inside tools/poppler/share where provided.
+https://poppler.freedesktop.org/
+https://github.com/oschwartz10612/poppler-windows
+
+Python packages bundled by PyInstaller retain the licenses of their upstream
+projects: PyInstaller, pytesseract, pdf2image, Pillow and
+pypdf. Project links and package versions are documented in README.md and the
+Python requirements files shipped with the source project.
